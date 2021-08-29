@@ -1,8 +1,8 @@
 Welcome to the NinjaSamples wiki!
 
 This is a repo of NinjaTrader examples:
-* Performance Sample
-* Shared Code Sample
+* Performance Sample (in work)
+* Shared Code Sample (in work)
 
 These examples are created in subfolders in C:\Users\..YourUserName..\Documents\NinjaTrader 8\bin\Custom, ass follows:
 ```
